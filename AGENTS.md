@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep StudyBuddy's lessons and study tools on the home page with browser-only PDF extraction, so children can start from the sample without accounts or document uploads leaving the browser.
