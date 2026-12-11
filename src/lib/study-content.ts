@@ -220,7 +220,12 @@ function createTopicPack(topic: string, size: LessonSize): StudyPack {
       `Try explaining ${cleanTopic} in your own words, without looking at your notes.`,
       `Give your brain a final check: what is one question you still have about ${cleanTopic}?`,
     ];
-    const skill = skills[index % skills.length];
+    const skill = skills[index % skills.length] ?? {
+      prompt: `What is a helpful first clue when learning about ${cleanTopic}?`,
+      correct: "A clear definition from class",
+      wrong: ["A random guess", "Skipping the examples"],
+      explanation: "A definition gives you a strong starting point for a new subject.",
+    };
     return {
       title: ["Start with the big idea", "Find an example", "Spot the details", "Make a connection", "Say it your way", "One last thought"][index] ?? "One more idea",
       body: prompts[index] ?? prompts[0] ?? `Explore ${cleanTopic} one idea at a time.`,

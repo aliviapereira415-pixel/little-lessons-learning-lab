@@ -892,6 +892,7 @@
 
   .study-tabs-list {
     display: flex;
+    justify-content: flex-start;
     overflow-x: auto;
     scrollbar-width: thin;
   }
