@@ -1,7 +1,8 @@
 # StudyBuddy roadmap
 
-- [x] Replace the home placeholder with the StudyBuddy design system.
-- [ ] Build the study desk, interactive lessons, quiz, and flashcards using volcano starter notes.
-- [ ] Add the 15/3 and 25/5 focus timer with start, pause, and reset.
-- [ ] Add PDF upload, text extraction, short bullets, and highlighted key sentences.
-- [ ] Verify desktop/mobile screens, central interactions, tests, and current build diagnostics.
+- [x] Build the warm, child-friendly study desk with five study tools and the volcano sample.
+- [ ] Replace mock topic/notes packs with grounded study packs and accurate scoring.
+- [ ] Improve local PDF validation, extraction, cleanup, and scanned-document privacy handling.
+- [ ] Persist multiple text highlights and add individual and clear-all controls.
+- [ ] Prevent long-answer overflow and keep controls clear of bottom badges.
+- [ ] Verify desktop/mobile flows, tests, current build diagnostics, and commit the finished changes.
